@@ -1,0 +1,13 @@
+# Netlify Configuration for Dra. Lauane Mendonça Bio Link
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[context.production.environment]
+  NODE_VERSION = "20"
